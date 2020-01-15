@@ -11,5 +11,4 @@ Startalk的目标是想解决企业在近20年的时间内没有统一的IM系�
 
 本文将分几个部分介绍这套系统，以及系统能给用户带来的价值。
 ### 后台服务安装
-[Ubuntu 环境](https://github.com/startalkIM/ejabberd/blob/master/doc/ubuntu.md)  
 [Centos 环境](https://github.com/startalkIM/ejabberd/blob/master/README.md)
